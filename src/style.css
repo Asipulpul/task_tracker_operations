@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  @apply bg-base-950 text-ink-100 font-body antialiased;
+  background-image: radial-gradient(circle at 15% 0%, rgba(123, 97, 255, 0.12), transparent 45%),
+    radial-gradient(circle at 85% 0%, rgba(74, 222, 222, 0.1), transparent 40%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(74, 222, 222, 0.25);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #232c40;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334059;
+  background-clip: padding-box;
+}
+
+:focus-visible {
+  outline: 2px solid #4adede;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.panel {
+  @apply bg-base-800/70 border border-white/[0.06] rounded-2xl shadow-panel backdrop-blur-sm;
+}
+
+.font-display {
+  letter-spacing: -0.01em;
+}
